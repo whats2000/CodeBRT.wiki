@@ -22,11 +22,11 @@ The comprehensive documentation for CodeBRT is hosted on our GitHub Pages site:
 
 ## 🤝 Contributing
 
-Interested in contributing? Check out our [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+Interested in contributing? Check out our [CONTRIBUTING.md](https://github.com/whats2000/CodeBRT/blob/main/CONTRIBUTING.md) for guidelines.
 
 ## 🛡️ Security
 
-For security concerns, please review our [SECURITY.md](SECURITY.md).
+For security concerns, please review our [SECURITY.md](https://github.com/whats2000/CodeBRT/blob/main/SECURITY.md).
 
 ## 📞 Support
 
